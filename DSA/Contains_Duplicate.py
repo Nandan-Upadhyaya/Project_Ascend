@@ -6,3 +6,4 @@ class Solution:
                 return True
             unique_set.add(nums[i])
         return False
+

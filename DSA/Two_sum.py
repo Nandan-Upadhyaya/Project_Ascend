@@ -6,3 +6,4 @@ class Solution:
             if complement in hashmap :
                 return [hashmap[complement], i]
             hashmap[val] = i
+

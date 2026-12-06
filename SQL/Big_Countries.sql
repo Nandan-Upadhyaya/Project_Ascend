@@ -23,6 +23,7 @@ Write a solution to find the name, population, and area of the big countries.
 Return the result table in any order.
 
 The result format is in the following example.
+Write a solution to show the unique ID of each user, If a user does not have a unique ID replace just show null.
 */
 
 -- Write your PostgreSQL query statement below
